@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;  
+}
+header, footer {
+    background-color: #5e3370;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+section{
+    padding: 20px;
+}
+button{
+    background-color: #5e3370;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 15px;
+}

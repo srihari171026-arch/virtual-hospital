@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>confirmation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Confirmation</h1></header>
+        <main>
+            <section>
+                <div style="font-size : 20pt ;" id="summary">
+                    <h1>Appointment Confirmed</h1>
+                    <p>Your appointment has been successfully booked. We look forward to seeing you!</p>
+                </div>
+                <a href="index.html" >home</a>
+               </section>
+        </main>
+        <script>
+            document.getElementById("summary").innerHTML = `
+            <b> Name:</b> ${localStorage.getItem("pname")} <br>
+            <b> doctor:</b> ${localStorage.getItem("doctor")}<br>
+                <b> date:</b> ${localStorage.getItem("date")} <br>
+                    appointment successfully booked 
+            `
+        </script>
+</body>
+</html>
